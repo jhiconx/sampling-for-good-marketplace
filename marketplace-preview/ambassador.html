@@ -73,7 +73,6 @@
  <div class="field"><label for="email">Email <span class="required">*</span></label><input id="email" type="email" name="email" autocomplete="email" maxlength="254" required placeholder="you@school.edu"></div>
  <div class="field"><label for="mobile">Mobile phone <span class="required">*</span></label><input id="mobile" type="tel" name="mobile" autocomplete="tel" maxlength="40" required placeholder="(555) 555-1234"></div>
  <div class="field"><label for="school">School you want to represent <span class="required">*</span></label><input id="school" name="school" maxlength="200" required placeholder="University / college"></div>
- <div class="field full"><label for="experience">Why would you be a great campus ambassador? <span class="muted">(optional)</span></label><textarea id="experience" name="experience" maxlength="1500" placeholder="Campus organizations, leadership, content creation, brand work, or anything you'd like us to know"></textarea></div>
  </div>
  <div style="position:absolute;left:-10000px" aria-hidden="true"><label for="website">Leave this field blank</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
  <label class="consent"><input id="consent" name="consent" type="checkbox" required><span>I agree that Sampling For Good / Iconx may contact me by email or phone about my application and campus opportunities. This is not consent to recurring promotional texts. <span class="required">*</span></span></label>
@@ -138,7 +137,6 @@
     email:String(d.get('email')||'').trim(),
     mobile:String(d.get('mobile')||'').trim(),
     school:String(d.get('school')||'').trim(),
-    experience:String(d.get('experience')||'').trim(),
     website:String(d.get('website')||'').trim(),
     consent:d.get('consent')==='on'
   };
